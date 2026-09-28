@@ -21,6 +21,7 @@
 #include <algorithm>
 #include <cassert>
 #include <cstring>
+#include <array>
 #include <lua.hpp>
 #include <sstream>
 
